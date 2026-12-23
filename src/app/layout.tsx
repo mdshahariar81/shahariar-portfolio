@@ -3,10 +3,16 @@ import type { Metadata } from "next";
 import {
   Syne,
   Manrope,
-  JetBrains_Mono,
-} from "next/font/google";
+  JetBrains_Mono, Geist } from "next/font/google";
 
 import "./globals.css";
+import { cn } from "@/lib/utils";
+
+import "@designcodeio/threeui/style.css";
+import "../components/preloader/preloader.css";
+import PortfolioGate from "@/components/preloader/PortfolioGate";
+
+const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
 const syne = Syne({
   subsets: ["latin"],
@@ -38,7 +44,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={cn("font-sans", geist.variable)}>
       <body
         className={`
           ${syne.variable}
@@ -46,7 +52,9 @@ export default function RootLayout({
           ${jetbrains.variable}
         `}
       >
-        {children}
+        <PortfolioGate>
+          {children}
+        </PortfolioGate>
       </body>
     </html>
   );
