@@ -53,7 +53,7 @@ export default function Hero() {
       >
         <div className="pointer-events-auto h-full w-full">
           <Lanyard
-            frontImage="/shahariar.png"
+            frontImage="/Shahariar.png"
             strapImage="/shahariar-lanyard.png"
             imageFit="cover"
             cardColor="#ffffff"
@@ -73,7 +73,7 @@ export default function Hero() {
             interactive={true}
             intro={true}
             className="pointer-events-auto h-full w-full"
-          />
+            />
         </div>
       </div>
 
