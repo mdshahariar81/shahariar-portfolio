@@ -142,8 +142,7 @@ export default function Footer() {
         <div className="flex flex-col items-start justify-between gap-5 pt-7 sm:flex-row sm:items-center">
 
           <p className="text-xs text-[#71717A]">
-            © {new Date().getFullYear()} Shahariar.
-            All rights reserved.
+           © 2026 Shahariar. All rights reserved.
           </p>
 
           <p className="text-xs text-[#71717A]">
